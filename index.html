@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solstice — Wood-Fired Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header id="siteHeader">
+    <div class="wrap">
+      <nav>
+        <a href="#home" class="logo"><span class="dot"></span>SOLSTICE</a>
+        <input type="checkbox" id="navToggle">
+        <ul class="nav-links">
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#reserve" class="nav-cta">Reserve a Table</a>
+        <label class="burger" for="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></label>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="ember-glow"></div>
+    <div class="wrap hero-content">
+      <span class="eyebrow">Wood-Fired Kitchen · Est. 2018</span>
+      <h1>Dinner is better <em>with fire.</em></h1>
+      <p>Solstice cooks over live oak and citrus wood — no gas, no shortcuts. Just seasonal ingredients, real flame, and
+        a room built for long evenings.</p>
+      <div class="btn-row">
+        <a href="#reserve" class="btn btn-solid">Reserve a Table</a>
+        <a href="#menu" class="btn btn-ghost">View the Menu</a>
+      </div>
+    </div>
+    <div class="scroll-cue"><span>Scroll</span>
+      <div class="line"></div>
+    </div>
+  </section>
+
+  <section id="philosophy">
+    <div class="wrap philosophy">
+      <div class="philosophy-media">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1000&auto=format&fit=crop"
+          alt="Chef tending an open wood fire in the kitchen">
+        <div class="frame"></div>
+      </div>
+      <div class="philosophy-text">
+        <span class="eyebrow">Our Philosophy</span>
+        <h2>One heat source. Every dish.</h2>
+        <p>Every plate that leaves our kitchen passes over the same open hearth — seared, smoked, or simply kissed by
+          the embers. It's a harder way to cook, and we think it's the only way worth doing.</p>
+        <p>Our menu changes with what the wood-fire and the season allow, sourced from growers within a half-day's drive
+          of the restaurant.</p>
+        <div class="stat-row">
+          <div class="stat"><b>6</b><span>Years Burning</span></div>
+          <div class="stat"><b>100%</b><span>Live-Fire Cooked</span></div>
+          <div class="stat"><b>28</b><span>Local Growers</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">The Table</span>
+        <h2>Tonight's Menu</h2>
+        <p>A working menu — it shifts weekly with the fire and the harvest. This is what's on tonight.</p>
+      </div>
+
+      <input type="radio" name="menutab" id="tab-starters" checked>
+      <input type="radio" name="menutab" id="tab-mains">
+      <input type="radio" name="menutab" id="tab-desserts">
+      <input type="radio" name="menutab" id="tab-drinks">
+
+      <div class="tabs">
+        <label for="tab-starters">Starters</label>
+        <label for="tab-mains">Mains</label>
+        <label for="tab-desserts">Desserts</label>
+        <label for="tab-drinks">Drinks</label>
+      </div>
+
+      <div class="menu-panels">
+        <div class="menu-panel" id="starters">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>CRISPY CHILLI BABYCORN</h4>
+                <div class="leader"></div><span class="price">$19</span>
+              </div>
+              <p>Charred corn, chili aioli, lime zest.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>PANEER TIKKA<span class="flame">●</span></h4>
+                <div class="leader"></div><span class="price">$14</span>
+              </div>
+              <p>Spiced cottage cheese, tikka masala, naan.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>GARLICK BREAD</h4>
+                <div class="leader"></div><span class="price">$9</span>
+              </div>
+              <p>Cultured butter, flaked salt, rosemary ash.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>CHICKEN PAKORA</h4>
+                <div class="leader"></div><span class="price">$24</span>
+              </div>
+              <p>Spiced chicken, chickpea flour, tamarind chutney.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>DRAGON CHICKEN</h4>
+                <div class="leader"></div><span class="price">$24</span>
+              </div>
+              <p>Spiced chicken, dragon fruit, tamarind chutney.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="mains">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>MUTTON BIRIYANI</h4>
+                <div class="leader"></div><span class="price">$52</span>
+              </div>
+              <p>spicy mutton with tasted rice.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>Whole Branzino</h4>
+                <div class="leader"></div><span class="price">$38</span>
+              </div>
+              <p>Citrus-wood roasted, fennel, preserved lemon.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>Smoked Half Chicken<span class="flame">●</span></h4>
+                <div class="leader"></div><span class="price">$29</span>
+              </div>
+              <p>Calabrian chili glaze, charred lime.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>Ash-Roasted Squash</h4>
+                <div class="leader"></div><span class="price">$24</span>
+              </div>
+              <p>Brown butter, sage, toasted pepitas.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="desserts">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>APPLE PIE</h4>
+                <div class="leader"></div><span class="price">$13</span>
+              </div>
+              <p>Apple tart with cinnamon and vanilla ice cream.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>Smoked Chocolate Torte</h4>
+                <div class="leader"></div><span class="price">$14</span>
+              </div>
+              <p>Sea salt, olive oil, espresso crumble.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="drinks">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>Ember Old Fashioned</h4>
+                <div class="leader"></div><span class="price">$17</span>
+              </div>
+              <p>Smoked bourbon, charred orange, demerara.</p>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-top">
+                <h4>House Red Blend</h4>
+                <div class="leader"></div><span class="price">$15</span>
+              </div>
+              <p>Glass, from our valley cellar partners.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Inside Solstice</span>
+        <h2>From the Heart</h2>
+      </div>
+      <div class="gallery-grid">
+        <a class="g1" href="#lb1"><img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=700&auto=format&fit=crop"
+            alt="Open hearth fire glowing in the kitchen"></a>
+        <a href="#lb2"><img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop"
+            alt="Plated wood-fired dish"></a>
+        <a href="#lb3"><img
+            src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=700&auto=format&fit=crop"
+            alt="Dining room ambiance"></a>
+        <a class="g4" href="#lb4"><img
+            src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=900&auto=format&fit=crop"
+            alt="Chef plating a dish"></a>
+        <a href="#lb5"><img
+            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=700&auto=format&fit=crop"
+            alt="Restaurant table setting"></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lb1"><a class="lb-close" href="#gallery">✕</a><img
+      src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1600&auto=format&fit=crop"
+      alt="Open hearth fire glowing in the kitchen"></div>
+  <div class="lightbox" id="lb2"><a class="lb-close" href="#gallery">✕</a><img
+      src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop"
+      alt="Plated wood-fired dish"></div>
+  <div class="lightbox" id="lb3"><a class="lb-close" href="#gallery">✕</a><img
+      src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=1200&auto=format&fit=crop"
+      alt="Dining room ambiance"></div>
+  <div class="lightbox" id="lb4"><a class="lb-close" href="#gallery">✕</a><img
+      src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1600&auto=format&fit=crop"
+      alt="Chef plating a dish"></div>
+  <div class="lightbox" id="lb5"><a class="lb-close" href="#gallery">✕</a><img
+      src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop"
+      alt="Restaurant table setting"></div>
+
+  <section class="testimonials">
+    <div class="wrap t-wrap">
+      <span class="eyebrow">Guest Notes</span>
+      <div class="t-track">
+        <div class="t-slide">
+          <div class="quote-mark">“</div>
+          <p>The ribeye tasted like it had a story to tell. Best table we've had all year.</p>
+          <div class="t-author">— Maya R., Regular Guest</div>
+        </div>
+        <div class="t-slide">
+          <div class="quote-mark">“</div>
+          <p>Every dish carries a little smoke. It's subtle, deliberate, and completely their own.</p>
+          <div class="t-author">— Daniel K., Local Food Critic</div>
+        </div>
+        <div class="t-slide">
+          <div class="quote-mark">“</div>
+          <p>We've celebrated three anniversaries here. The fire is a great excuse to stay all night.</p>
+          <div class="t-author">— Priya &amp; Sam</div>
+        </div>
+      </div>
+      <div class="t-hint">Swipe or scroll for more →</div>
+    </div>
+  </section>
+
+  <section id="reserve">
+    <div class="wrap reservation">
+      <div class="res-info">
+        <span class="eyebrow">Book a Table</span>
+        <h2>Come sit by the fire.</h2>
+        <p>Tables are held for 15 minutes past reservation time. Parties of 7 or more, please call us directly.</p>
+        <div class="res-detail"><b>Hours</b><span>Tue–Sun, 5:00 PM – 11:00 PM. Closed Mondays.</span></div>
+        <div class="res-detail"><b>Address</b><span>14 Kiln Street, Riverside District</span></div>
+        <div class="res-detail"><b>Phone</b><span>(555) 014-2200</span></div>
+      </div>
+
+      <div class="ticket">
+        <div class="ticket-head">
+          <h4>Reservation</h4>
+          <span>No. 0142</span>
+        </div>
+        <form>
+          <div class="field-row">
+            <div class="field">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" required>
+            </div>
+            <div class="field">
+              <label for="resTime">Time</label>
+              <input type="time" id="resTime" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="resGuests">Party Size</label>
+            <select id="resGuests">
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+              <option>6 Guests</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="resName">Name</label>
+            <input type="text" id="resName" placeholder="Your full name" required>
+          </div>
+          <div class="field">
+            <label for="resEmail">Email</label>
+            <input type="email" id="resEmail" placeholder="you@email.com" required>
+          </div>
+          <button type="submit" class="btn btn-solid">Confirm Reservation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo"><span class="dot"></span>SOLSTICE</a>
+          <p>A wood-fired restaurant cooking every dish over live oak and citrus wood, since 2018.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <p>14 Kiln Street</p>
+          <p>Riverside District</p>
+          <p>Open Tue–Sun, 5–11 PM</p>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <a href="tel:+15550142200">(555) 014-2200</a>
+          <a href="mailto:hello@solsticefire.com">hello@solsticefire.com</a>
+        </div>
+        <div class="footer-col">
+          <h5>Follow</h5>
+          <a href="#">Instagram</a>
+          <a href="#">Newsletter</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Solstice Kitchen</span>
+        <span>Built with HTML &amp; CSS</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
